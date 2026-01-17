@@ -8,7 +8,7 @@ import re
 
 # ================= 1. 配置区域 =================
 
-API_KEY = "sk-0dfa6e7ad8b94d9e98a2ce5e422e4ec3"
+API_KEY = "sk-******************************"
 BASE_URL = "https://dashscope.aliyuncs.com/compatible-mode/v1"
 
 NEO4J_URI = "bolt://localhost:7687"
